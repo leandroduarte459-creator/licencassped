@@ -1,12 +1,12 @@
 {
  "payload": {
   "canal": "uniao",
-  "versao": "2.5.31",
-  "arquivo": "uniao_2.5.31.zip",
-  "sha256": "f40cc79489cc210f8fbf0e21de5b1fa0e16b9ac4656982fd9e186c296c09468e",
-  "tamanho": 241153,
+  "versao": "2.5.32",
+  "arquivo": "uniao_2.5.32.zip",
+  "sha256": "938667fed05e625ec6722d93eac38121ecc7258a003fef2798a643141604dee7",
+  "tamanho": 241657,
   "notas": "",
-  "publicado_em": "2026-12-02T15:11:47"
+  "publicado_em": "2026-12-02T15:19:01"
  },
- "assinatura": "7QJymPS/KNxhmScvXh1AiKne/w+MqSwETp9EHDKebP431dFrLAiF1zRyDSdtqRz3r2MC4/xyCmXohwRXprUQBw=="
+ "assinatura": "tbtKEyMSoJ1OWX00j85u0bulEXE8F+weh2/Zh/S5Y140AyzmwHxBe3YleXDcZeoypzvU81nN/JklBQZXl/HyDQ=="
 }
