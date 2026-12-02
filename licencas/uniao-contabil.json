@@ -1,0 +1,12 @@
+{
+ "payload": {
+  "codigo": "uniao-contabil",
+  "cliente": "UNIAO CONTABIL",
+  "produto": "UNIÃO CONTÁBIL SPED",
+  "ativo": true,
+  "valida_ate": "2027-01-01",
+  "mensagem_bloqueio": "",
+  "emitido_em": "2026-12-02T11:21:35"
+ },
+ "assinatura": "cUdZ0ofkyMLhvYPuR/1Cj8dJ2hi9Ohnp7/kmCb/WYoT5t9sge+c+d9q0J8PAwOOKdfvyfuWIDYEdZP6uM1coBw=="
+}
